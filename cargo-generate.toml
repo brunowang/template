@@ -1,0 +1,4 @@
+# cargo-generate.toml
+[template]
+# include 与 exclude 二选一；exclude 表示：仍然复制该文件，但跳过 Liquid 替换
+exclude = ["cliff.toml"]
